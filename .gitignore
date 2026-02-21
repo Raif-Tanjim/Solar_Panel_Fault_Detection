@@ -1,0 +1,10 @@
+*.png
+*.jpg
+*.jpeg
+!Faulty_solar_panel/*.png
+!Faulty_solar_panel/*.jpg
+!Faulty_solar_panel/*.jpeg
+
+__pycache__/
+.ipynb_checkpoints/
+.env
